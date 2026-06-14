@@ -1,0 +1,38 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.navbar{
+display: flex;
+justify-content: center;
+align-items: center;
+background:rgb(7, 17, 36);
+padding: 10px 10px;
+
+}
+.logo img{
+    width: 50px;
+    height: 50px;
+    border-radius: 30%;
+    object-fit: cover;
+    border: 3px solid white;   
+}
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+
+}
+.menu a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    transition: 0.5s;
+}
+.menu a:hover{
+    color:black;
+    padding: 10px;
+    font-weight: bold;
+    background-color: #ffee32;
+    border-radius: 15px;
+}
